@@ -1,16 +1,47 @@
-## Hi there 👋
+```markdown
+# Hi, I'm Aswinkumar J 👋
 
-<!--
-**Aswinkumar-1905/Aswinkumar-1905** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MBA HR & Finance | Aspiring HR Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an MBA graduate specializing in HR & Finance, interested in Human Resources, Talent Acquisition, Recruitment, and HR Operations.
+
+I have practical exposure to recruitment activities, candidate sourcing, resume screening, job description preparation, and recruitment coordination.
+
+### 🎯 Areas of Interest
+- Human Resources
+- Talent Acquisition
+- Recruitment & Selection
+- HR Operations
+- Vendor Management
+
+### 🛠️ Skills
+- Candidate Sourcing
+- Resume Screening
+- Boolean Search
+- Job Description Analysis
+- Recruitment Coordination
+- MS Excel
+- MS Word
+- PowerPoint
+- Power BI
+
+### 🎓 Education
+- MBA – HR & Finance
+- B.Com – Computer Applications
+
+### 📜 Certifications
+- NPTEL – AI in HR
+- EY & Microsoft – AI Skills Passport
+- TCS iON – Accounting Fundamentals
+
+### 📍 Location
+Salem, Tamil Nadu, India
+
+### 🤝 Connect With Me
+- LinkedIn: [Aswinkumar J](https://www.linkedin.com/in/aswinkumar-jakak)
+
+---
+*Adaptable, enthusiastic and willing to learn.*
+```
